@@ -1,0 +1,4 @@
+repository "GPG222.Project/GPG222.Project@16768281971145@cloud"
+  path "/"
+    br "/main"
+    co "/main"
